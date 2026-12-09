@@ -1,6 +1,6 @@
 import { useRef, useState } from "react";
 import { motion, useReducedMotion } from "framer-motion";
-import { FaGithub, FaLinkedin, FaEnvelope } from "react-icons/fa";
+import { FaGithub, FaLinkedin } from "react-icons/fa";
 
 const FORM_ENDPOINT = "https://formspree.io/f/mwllegqj";
 
@@ -96,45 +96,51 @@ function Contact() {
         <p className="section-subtitle">Have a project or opportunity in mind? Let’s talk.</p>
 
         <form className="contact-form" onSubmit={handleSubmit} aria-busy={isSubmitting}>
-          <label className="sr-only" htmlFor="contact-name">Your name</label>
-          <input
-            id="contact-name"
-            type="text"
-            name="name"
-            autoComplete="name"
-            required
-            disabled={isSubmitting}
-            placeholder="Your Name"
-            value={formData.name}
-            onChange={handleChange}
-          />
+          <div className="contact-field">
+            <label htmlFor="contact-name">Your name</label>
+            <input
+              id="contact-name"
+              type="text"
+              name="name"
+              autoComplete="name"
+              required
+              disabled={isSubmitting}
+              value={formData.name}
+              onChange={handleChange}
+            />
+          </div>
 
-          <label className="sr-only" htmlFor="contact-email">Your email</label>
-          <input
-            id="contact-email"
-            type="email"
-            name="email"
-            autoComplete="email"
-            required
-            disabled={isSubmitting}
-            placeholder="Your Email"
-            value={formData.email}
-            onChange={handleChange}
-          />
+          <div className="contact-field">
+            <label htmlFor="contact-email">Your email</label>
+            <input
+              id="contact-email"
+              type="email"
+              name="email"
+              autoComplete="email"
+              required
+              disabled={isSubmitting}
+              value={formData.email}
+              onChange={handleChange}
+            />
+          </div>
 
-          <label className="sr-only" htmlFor="contact-message">Your message</label>
-          <textarea
-            id="contact-message"
-            name="message"
-            required
-            disabled={isSubmitting}
-            placeholder="Your Message"
-            rows="6"
-            value={formData.message}
-            onChange={handleChange}
-          ></textarea>
+          <div className="contact-field">
+            <label htmlFor="contact-message">Your message</label>
+            <textarea
+              id="contact-message"
+              name="message"
+              required
+              disabled={isSubmitting}
+              rows="6"
+              value={formData.message}
+              onChange={handleChange}
+            ></textarea>
+          </div>
 
-          <input type="text" name="_gotcha" className="contact-honeypot" tabIndex={-1} autoComplete="off" aria-hidden="true" />
+          <div className="contact-honeypot" aria-hidden="true">
+            <label htmlFor="contact-gotcha">Leave this field blank</label>
+            <input id="contact-gotcha" type="text" name="_gotcha" tabIndex={-1} autoComplete="off" />
+          </div>
 
           <div className="form-feedback">
             <p className="form-error" role="alert">{error}</p>
@@ -148,7 +154,6 @@ function Contact() {
         <p className="contact-alternative">Prefer email? <a href="mailto:chouwyatt@gmail.com">chouwyatt@gmail.com</a></p>
 
         <div className="social-links">
-          <a href="mailto:chouwyatt@gmail.com" aria-label="Email Wyatt Chou"><FaEnvelope /></a>
           <a href="https://github.com/Wyattchou" target="_blank" rel="noopener noreferrer" aria-label="Wyatt Chou on GitHub"><FaGithub /></a>
           <a href="https://www.linkedin.com/in/wyatt-chou-313258289/" target="_blank" rel="noopener noreferrer" aria-label="Wyatt Chou on LinkedIn"><FaLinkedin /></a>
         </div>

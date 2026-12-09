@@ -109,22 +109,22 @@
         <div><div class="section-index">03 / Task-based evaluation</div><h2 class="section-title" id="testing-title">Follow the experience.</h2></div>
         <div><p class="section-lead">Instead of asking only whether users liked the interface, I designed tasks around things they needed to accomplish.</p><div class="body-copy"><p>I developed a Maze testing flow for a realistic first-use journey. The planned sequence covered orientation, interpretation, discovery, session continuity, and navigation. It is presented here as study design, without claiming completed sessions or measured results.</p></div></div>
       </div>
-      <div class="exhibit-heading"><p class="divider-label">Core-task journey</p><span class="work-status">Designed · Maze study flow</span></div>
+      <div class="exhibit-heading"><h3 class="divider-label">Core-task journey</h3><span class="work-status">Designed · Maze study flow</span></div>
       <div class="journey" aria-label="Five-stage usability task journey">
-        <div class="journey-step"><div class="journey-dot">01</div><h3>Enter the app</h3><p>Sign in or create an account.</p></div>
-        <div class="journey-step"><div class="journey-dot">02</div><h3>Check in</h3><p>Complete a mood interaction.</p></div>
-        <div class="journey-step"><div class="journey-dot">03</div><h3>Discover</h3><p>Find a relevant guided activity.</p></div>
-        <div class="journey-step"><div class="journey-dot">04</div><h3>Complete</h3><p>Start and finish Basic Breathing.</p></div>
-        <div class="journey-step"><div class="journey-dot">05</div><h3>Reorient</h3><p>Locate the profile area.</p></div>
+        <div class="journey-step"><div class="journey-dot">01</div><h4>Enter the app</h4><p>Sign in or create an account.</p></div>
+        <div class="journey-step"><div class="journey-dot">02</div><h4>Check in</h4><p>Complete a mood interaction.</p></div>
+        <div class="journey-step"><div class="journey-dot">03</div><h4>Discover</h4><p>Find a relevant guided activity.</p></div>
+        <div class="journey-step"><div class="journey-dot">04</div><h4>Complete</h4><p>Start and finish Basic Breathing.</p></div>
+        <div class="journey-step"><div class="journey-dot">05</div><h4>Reorient</h4><p>Locate the profile area.</p></div>
       </div>
       <span class="caption">Task-flow reconstruction based on research planning. This graphic does not represent a measured conversion funnel or actual app screens.</span>
-      <div class="exhibit-heading"><p class="divider-label">Questions surfaced during evaluation</p><span class="work-status">Evaluated · TestFlight builds</span></div>
+      <div class="exhibit-heading"><h3 class="divider-label">Questions surfaced during evaluation</h3><span class="work-status">Evaluated · TestFlight builds</span></div>
       <div class="finding-grid">
-        <article class="finding"><span class="finding-num">01</span><h3>Does the system make sense?</h3><p>People need to understand that a mood or AI interaction registered their input and what the next step will be. Missing feedback states make that relationship unclear.</p></article>
-        <article class="finding"><span class="finding-num">02</span><h3>Can the session continue?</h3><p>Controls, timers, previews, and transitions need to behave consistently. A failed action can interrupt the intended experience and invalidate downstream test steps.</p></article>
-        <article class="finding"><span class="finding-num">03</span><h3>Can users regain orientation?</h3><p>The route back to profile or another feature should be understandable without researcher intervention, especially after completing a guided activity.</p></article>
+        <article class="finding"><span class="finding-num">01</span><h4>Does the system make sense?</h4><p>People need to understand that a mood or AI interaction registered their input and what the next step will be. Missing feedback states make that relationship unclear.</p></article>
+        <article class="finding"><span class="finding-num">02</span><h4>Can the session continue?</h4><p>Controls, timers, previews, and transitions need to behave consistently. A failed action can interrupt the intended experience and invalidate downstream test steps.</p></article>
+        <article class="finding"><span class="finding-num">03</span><h4>Can users regain orientation?</h4><p>The route back to profile or another feature should be understandable without researcher intervention, especially after completing a guided activity.</p></article>
       </div>
-      <div class="divider-label">The distinction that mattered</div>
+      <h3 class="divider-label">The distinction that mattered</h3>
       <div class="contrast">
         <div class="contrast-item"><h4>Build failure</h4><p>An activity cannot advance because a control or transition is broken. The task outcome primarily identifies a technical blocker.</p><span class="status">Flag & retest</span></div>
         <div class="contrast-item"><h4>Usability friction</h4><p>The interaction works, but a person hesitates, misinterprets a label, or struggles to find the next action.</p><span class="status">Investigate the design</span></div>
@@ -160,7 +160,7 @@
         </div>
         <div class="flowcaption">Process illustration. Invitations and welcome messaging were coordinated; the full follow-up automation was proposed and is not presented here as implemented.</div>
       </div>
-      <div class="divider-label">An intentional implementation trade-off</div>
+      <h3 class="divider-label">An intentional implementation trade-off</h3>
       <table class="tradeoffs" aria-label="Time-based versus behavior-based beta follow-up"><thead><tr><th>Approach</th><th>Advantage</th><th>Failure mode</th><th>Implication</th></tr></thead>
       <tbody><tr><td data-label="Approach"><strong>Time-based</strong><br>Initial proposal</td><td data-label="Advantage">Simple to administer without app-event instrumentation</td><td data-label="Failure mode">A survey might reach someone who has barely used the product</td><td data-label="Implication">Use cautious language and check exposure before interpreting feedback</td></tr>
       <tr><td data-label="Approach"><strong>Behavior-based</strong><br>Future concept</td><td data-label="Advantage">More relevant outreach following a meaningful activity</td><td data-label="Failure mode">Requires trustworthy events, consent, and suppression logic</td><td data-label="Implication">Only personalize when the instrumentation and safeguards are dependable</td></tr></tbody></table>
@@ -177,8 +177,8 @@
         <article class="output"><div class="category">Designed / proposed</div><h3>Feedback operating plan</h3><p>A welcome, check-in, and survey sequence—with follow-up logic, channel choices, and safeguards for a future more personalized version.</p></article>
       </div>
       <div class="impact-banner">
-        <div><div class="label">What the work established</div><p>A clearer framework for separating technical blockers from usability problems, specifying testable product journeys, and collecting feedback after more informed app exposure.</p></div>
-        <div><div class="label">What I cannot claim yet</div><p>No verified improvement in retention, onboarding completion, satisfaction, or AI trust. Those outcomes would require comparable baseline data, confirmed shipping status, and attributable measurement.</p></div>
+        <div><h3 class="label">What the work established</h3><p>A clearer framework for separating technical blockers from usability problems, specifying testable product journeys, and collecting feedback after more informed app exposure.</p></div>
+        <div><h3 class="label">What I cannot claim yet</h3><p>No verified improvement in retention, onboarding completion, satisfaction, or AI trust. Those outcomes would require comparable baseline data, confirmed shipping status, and attributable measurement.</p></div>
       </div>
     </section>
 
@@ -186,11 +186,11 @@
       <div class="section-top"><div><div class="section-index">07 / Reflection</div><h2 class="section-title" id="reflection-title">Better evidence, better choices.</h2></div>
         <div><p class="section-lead">The most important shift in my thinking was learning to protect the meaning of research—not just collect more of it.</p><div class="body-copy"><p>A person who cannot finish an activity because a button is broken is telling us something important, but not necessarily that the interaction design is difficult. Likewise, a beta participant who received an invitation but never explored the app cannot answer the same questions as someone who completed multiple sessions.</p><p>I learned to think about research quality as a chain: stable tasks, clear observation, participant context, careful interpretation, and a team process for acting on the results.</p></div></div>
       </div>
-      <div class="divider-label">What I would validate next</div>
+      <h3 class="divider-label">What I would validate next</h3>
       <div class="next-steps">
-        <div class="next"><div class="n">01</div><h3>Stabilize the core journey</h3><p>Confirm key actions work on the target build before evaluating completion or navigation comprehension.</p></div>
-        <div class="next"><div class="n">02</div><h3>Run bounded usability sessions</h3><p>Record actual task outcomes, errors, and participant reasoning, linked to build versions.</p></div>
-        <div class="next"><div class="n">03</div><h3>Connect feedback to exposure</h3><p>Use appropriate, consented product events where reliable; compare feedback by meaningful activity rather than invitation alone.</p></div>
+        <div class="next"><div class="n">01</div><h4>Stabilize the core journey</h4><p>Confirm key actions work on the target build before evaluating completion or navigation comprehension.</p></div>
+        <div class="next"><div class="n">02</div><h4>Run bounded usability sessions</h4><p>Record actual task outcomes, errors, and participant reasoning, linked to build versions.</p></div>
+        <div class="next"><div class="n">03</div><h4>Connect feedback to exposure</h4><p>Use appropriate, consented product events where reliable; compare feedback by meaningful activity rather than invitation alone.</p></div>
       </div>
     </section>
 

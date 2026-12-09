@@ -82,6 +82,8 @@ main:focus { outline: none; }
 .skill-pill { background: var(--background); border: 1px solid rgba(117, 176, 243, .55); padding: 10px 16px; border-radius: 30px; font-size: 14px; }
 
 .contact-form { width: 100%; max-width: 600px; display: flex; flex-direction: column; gap: 18px; margin-top: 16px; text-align: left; }
+.contact-field { display: grid; gap: 6px; }
+.contact-field > label { color: var(--text); font-weight: 600; }
 .contact-form input, .contact-form textarea { width: 100%; padding: 14px 18px; border-radius: 12px; border: 2px solid transparent; font-size: 16px; color: #101b27; background: #f5f7fb; }
 .contact-form textarea { resize: vertical; min-height: 160px; }
 .contact-form input:focus, .contact-form textarea:focus { border-color: var(--accent); }
